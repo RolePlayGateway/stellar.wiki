@@ -1,1 +1,1 @@
-[RPG](https://www.roleplaygateway.com) · [@rpg/core](https://github.com/RolePlayGateway/rpg) · [@fabric/dev](https://dev.fabric.pub) · [GitHub](https://github.com/FabricLabs) · [@FabricProtocol](https://twitter.com/FabricProtocol)
+[RPG](https://www.roleplaygateway.com) · [Universes](https://medium.com/universes) · [@rpg/core](https://github.com/RolePlayGateway/rpg) · [@fabric/dev](https://dev.fabric.pub) · [GitHub](https://github.com/FabricLabs) · [@FabricProtocol](https://twitter.com/FabricProtocol)
